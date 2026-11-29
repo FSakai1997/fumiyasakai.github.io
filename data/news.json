@@ -23,7 +23,23 @@
         },
         "layout": "center"
       },
-      "citations": []
+      "citations": [
+        {
+          "text": {
+            "ja": "Frontier Research in Extreme Condition Sciences (FRiENDS)",
+            "en": ""
+          },
+          "links": [
+            {
+              "label": {
+                "ja": "ホームページを見る",
+                "en": "View the page"
+              },
+              "url": "https://www.newcornerstonesymposia.org.cn/detail?id=531509220294557696"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "2026-11-20-jxtx",
