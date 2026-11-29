@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "2026-11-29-fdf0",
+      "date": "2026-11-29",
+      "dateLabel": "",
+      "tag": "News",
+      "draft": true,
+      "ja": {
+        "title": "",
+        "body": "<p></p>\n"
+      },
+      "en": {
+        "title": "",
+        "body": ""
+      },
+      "image": {
+        "src": "image/FRiENDS_award.jpg",
+        "alt": {
+          "ja": "",
+          "en": ""
+        },
+        "layout": "center"
+      },
+      "citations": []
+    },
+    {
       "id": "2026-11-20-jxtx",
       "date": "2026-11-20",
       "dateLabel": "",
